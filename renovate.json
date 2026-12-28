@@ -10,10 +10,11 @@
         "/^.github/workflows/[^/]+\\.ya?ml$/"
       ],
       "matchStrings": [
-        "hugo-version: ['\"]?(?<currentValue>[\\d\\.]+)['\"]?"
+        "HUGO_VERSION: ['\"]?(?<currentValue>[\\d\\.]+)['\"]?"
       ],
       "depNameTemplate": "gohugoio/hugo",
-      "datasourceTemplate": "github-releases"
+      "datasourceTemplate": "github-releases",
+      "extractVersionTemplate": "^v(?<version>.+)$"
     }
   ]
 }
